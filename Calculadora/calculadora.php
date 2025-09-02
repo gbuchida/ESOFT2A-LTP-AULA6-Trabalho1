@@ -9,11 +9,12 @@ echo "Seu IMC é: " . number_format($imc, 2) . "<br>";
 
 if ($imc < 18.5) {
     echo "Classificação: Abaixo do peso";
-} elseif ($imc >= 18.5 && $imc <= 24.9) {
+} else if ($imc >= 18.5 && $imc <= 24.9) {
     echo "Classificação: Peso normal";
-} elseif ($imc >= 25 && $imc <= 29.9) {
+} else if ($imc >= 25 && $imc <= 29.9) {
     echo "Classificação: Sobrepeso";
 } else {
     echo "Classificação: Obesidade";
 }
 ?>
+
